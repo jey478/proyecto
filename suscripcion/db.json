@@ -1,0 +1,39 @@
+{
+  "inventario": [
+    {
+      "id": "6c6d",
+      "nombre": "juan",
+      "cantidad": 23,
+      "categoria": "rrrr",
+      "precio": 78
+    },
+    {
+      "id": "e140",
+      "nombre": "ffff",
+      "categoria": "rrrrr",
+      "cantidad": 20,
+      "precio": 50
+    },
+    {
+      "id": "53c8",
+      "nombre": "luis",
+      "categoria": "uwuwuwuuw",
+      "cantidad": 10,
+      "precio": 20
+    },
+    {
+      "id": "8784",
+      "nombre": "dsdsdsd",
+      "categoria": "dsdsd",
+      "cantidad": 12,
+      "precio": 13
+    },
+    {
+      "id": "352c",
+      "nombre": "444",
+      "categoria": "666",
+      "cantidad": 12,
+      "precio": 30
+    }
+  ]
+}
